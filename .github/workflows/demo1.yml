@@ -1,0 +1,8 @@
+name: Test-action
+on: push
+jobs: 
+  my-test-job:
+    runs-on: ubuntu-latest
+    steps:
+     - name: 1st-step
+       run: echo "this is first step to performs"
